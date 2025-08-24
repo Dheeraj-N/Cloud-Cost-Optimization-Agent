@@ -1,0 +1,427 @@
+[
+    {
+        "resource_id": "ec2-6424",
+        "service": "EC2",
+        "region": "eu-central-1",
+        "instance_type": "c5.xlarge",
+        "monthly_cost_usd": 261.37,
+        "unblended_cost": 548.93,
+        "usage_amount": 673,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 88.2,
+            "memory_utilization_pct": 42.3,
+            "network_in_gb": 442,
+            "network_out_gb": 328
+        },
+        "tags": {
+            "env": "staging",
+            "team": "mlops"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ebs-3914",
+        "service": "EBS",
+        "region": "us-east-1",
+        "volume_type": "io1",
+        "volume_size_gb": 1974,
+        "monthly_cost_usd": 489.12,
+        "unblended_cost": 93.96,
+        "usage_amount": 386,
+        "usage_unit": "GB-Month",
+        "metrics": {
+            "iops": 3958,
+            "throughput_mbps": 36
+        },
+        "tags": {
+            "env": "staging",
+            "team": "analytics"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ebs-5053",
+        "service": "EBS",
+        "region": "eu-central-1",
+        "volume_type": "sc1",
+        "volume_size_gb": 1952,
+        "monthly_cost_usd": 302.86,
+        "unblended_cost": 122.67,
+        "usage_amount": 628,
+        "usage_unit": "GB-Month",
+        "metrics": {
+            "iops": 906,
+            "throughput_mbps": 440
+        },
+        "tags": {
+            "env": "dev",
+            "team": "analytics"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-6234",
+        "service": "RDS",
+        "region": "us-west-2",
+        "instance_class": "db.t4g.micro",
+        "engine": "mysql",
+        "monthly_cost_usd": 991.43,
+        "unblended_cost": 114.26,
+        "usage_amount": 260,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 29.1,
+            "memory_utilization_pct": 56.7,
+            "connections": 46,
+            "iops": 437
+        },
+        "tags": {
+            "env": "dev",
+            "team": "backend"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-3451",
+        "service": "RDS",
+        "region": "us-east-1",
+        "instance_class": "db.t3.medium",
+        "engine": "postgres",
+        "monthly_cost_usd": 859.75,
+        "unblended_cost": 959.03,
+        "usage_amount": 366,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 29.4,
+            "memory_utilization_pct": 36.0,
+            "connections": 40,
+            "iops": 18
+        },
+        "tags": {
+            "env": "prod",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-6723",
+        "service": "RDS",
+        "region": "us-west-2",
+        "instance_class": "db.r5.2xlarge",
+        "engine": "sqlserver",
+        "monthly_cost_usd": 1269.52,
+        "unblended_cost": 280.6,
+        "usage_amount": 686,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 43.2,
+            "memory_utilization_pct": 5.1,
+            "connections": 24,
+            "iops": 475
+        },
+        "tags": {
+            "env": "prod",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ec2-6126",
+        "service": "EC2",
+        "region": "eu-central-1",
+        "instance_type": "m5.large",
+        "monthly_cost_usd": 961.47,
+        "unblended_cost": 226.31,
+        "usage_amount": 326,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 4.0,
+            "memory_utilization_pct": 51.5,
+            "network_in_gb": 500,
+            "network_out_gb": 452
+        },
+        "tags": {
+            "env": "dev",
+            "team": "mlops"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ebs-4593",
+        "service": "EBS",
+        "region": "eu-central-1",
+        "volume_type": "gp2",
+        "volume_size_gb": 77,
+        "monthly_cost_usd": 439.33,
+        "unblended_cost": 442.33,
+        "usage_amount": 208,
+        "usage_unit": "GB-Month",
+        "metrics": {
+            "iops": 5936,
+            "throughput_mbps": 87
+        },
+        "tags": {
+            "env": "prod",
+            "team": "security"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-1416",
+        "service": "RDS",
+        "region": "us-east-1",
+        "instance_class": "db.r5.2xlarge",
+        "engine": "mysql",
+        "monthly_cost_usd": 841.82,
+        "unblended_cost": 558.76,
+        "usage_amount": 582,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 3.8,
+            "memory_utilization_pct": 35.2,
+            "connections": 4,
+            "iops": 114
+        },
+        "tags": {
+            "env": "prod",
+            "team": "backend"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ec2-3536",
+        "service": "EC2",
+        "region": "eu-central-1",
+        "instance_type": "t2.micro",
+        "monthly_cost_usd": 42.35,
+        "unblended_cost": 709.35,
+        "usage_amount": 673,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 33.5,
+            "memory_utilization_pct": 66.6,
+            "network_in_gb": 209,
+            "network_out_gb": 144
+        },
+        "tags": {
+            "env": "prod",
+            "team": "engineering"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-3170",
+        "service": "RDS",
+        "region": "us-east-1",
+        "instance_class": "db.m5.large",
+        "engine": "postgres",
+        "monthly_cost_usd": 1252.8,
+        "unblended_cost": 432.69,
+        "usage_amount": 465,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 46.9,
+            "memory_utilization_pct": 29.4,
+            "connections": 28,
+            "iops": 121
+        },
+        "tags": {
+            "env": "dev",
+            "team": "backend"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ec2-4441",
+        "service": "EC2",
+        "region": "us-west-2",
+        "instance_type": "m5.large",
+        "monthly_cost_usd": 489.68,
+        "unblended_cost": 1055.78,
+        "usage_amount": 429,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 57.9,
+            "memory_utilization_pct": 34.9,
+            "network_in_gb": 290,
+            "network_out_gb": 456
+        },
+        "tags": {
+            "env": "prod",
+            "team": "engineering"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ec2-8752",
+        "service": "EC2",
+        "region": "us-east-1",
+        "instance_type": "c5.xlarge",
+        "monthly_cost_usd": 792.76,
+        "unblended_cost": 238.96,
+        "usage_amount": 433,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 46.4,
+            "memory_utilization_pct": 4.6,
+            "network_in_gb": 266,
+            "network_out_gb": 288
+        },
+        "tags": {
+            "env": "staging",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ec2-9035",
+        "service": "EC2",
+        "region": "us-west-2",
+        "instance_type": "c5.xlarge",
+        "monthly_cost_usd": 495.23,
+        "unblended_cost": 362.18,
+        "usage_amount": 493,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 30.1,
+            "memory_utilization_pct": 35.2,
+            "network_in_gb": 279,
+            "network_out_gb": 118
+        },
+        "tags": {
+            "env": "dev",
+            "team": "mlops"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-4004",
+        "service": "RDS",
+        "region": "eu-central-1",
+        "instance_class": "db.t3.medium",
+        "engine": "mysql",
+        "monthly_cost_usd": 1349.05,
+        "unblended_cost": 408.81,
+        "usage_amount": 629,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 49.9,
+            "memory_utilization_pct": 67.5,
+            "connections": 46,
+            "iops": 400
+        },
+        "tags": {
+            "env": "prod",
+            "team": "backend"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ec2-8512",
+        "service": "EC2",
+        "region": "eu-central-1",
+        "instance_type": "m5.large",
+        "monthly_cost_usd": 899.48,
+        "unblended_cost": 567.46,
+        "usage_amount": 249,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 88.9,
+            "memory_utilization_pct": 11.9,
+            "network_in_gb": 235,
+            "network_out_gb": 397
+        },
+        "tags": {
+            "env": "dev",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "ebs-9704",
+        "service": "EBS",
+        "region": "us-east-1",
+        "volume_type": "gp2",
+        "volume_size_gb": 1344,
+        "monthly_cost_usd": 475.66,
+        "unblended_cost": 352.11,
+        "usage_amount": 628,
+        "usage_unit": "GB-Month",
+        "metrics": {
+            "iops": 7328,
+            "throughput_mbps": 386
+        },
+        "tags": {
+            "env": "prod",
+            "team": "infra"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-8258",
+        "service": "RDS",
+        "region": "us-east-1",
+        "instance_class": "db.m5.large",
+        "engine": "postgres",
+        "monthly_cost_usd": 642.88,
+        "unblended_cost": 943.16,
+        "usage_amount": 549,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 9.3,
+            "memory_utilization_pct": 36.8,
+            "connections": 26,
+            "iops": 15
+        },
+        "tags": {
+            "env": "staging",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-9588",
+        "service": "RDS",
+        "region": "us-east-1",
+        "instance_class": "db.t3.medium",
+        "engine": "sqlserver",
+        "monthly_cost_usd": 1241.28,
+        "unblended_cost": 1091.92,
+        "usage_amount": 675,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 48.5,
+            "memory_utilization_pct": 20.4,
+            "connections": 24,
+            "iops": 205
+        },
+        "tags": {
+            "env": "staging",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "rds-4133",
+        "service": "RDS",
+        "region": "us-east-1",
+        "instance_class": "db.t3.medium",
+        "engine": "oracle",
+        "monthly_cost_usd": 408.59,
+        "unblended_cost": 855.93,
+        "usage_amount": 611,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 48.1,
+            "memory_utilization_pct": 9.3,
+            "connections": 28,
+            "iops": 50
+        },
+        "tags": {
+            "env": "staging",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    }
+]

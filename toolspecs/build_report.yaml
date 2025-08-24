@@ -1,0 +1,13 @@
+name: build_report
+description: Generate a structured report from findings + savings summary.
+inputs:
+  findings: list[object]
+  summary: object
+  format: string  # "markdown" | "json" | "both"
+  approvals_required: bool  # if true, marks report as draft until approved
+outputs:
+  report_md: string  # if markdown selected
+  report_json: object  # if json selected
+  approvals:
+    required: bool
+    status: string  # "pending", "approved"

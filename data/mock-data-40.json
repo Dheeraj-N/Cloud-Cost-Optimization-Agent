@@ -1,0 +1,875 @@
+[
+    {
+        "service": "EC2",
+        "resource_id": "i-87142",
+        "region": "ap-south-1",
+        "instance_type": "t3.small",
+        "monthly_cost_usd": 277.82,
+        "unblended_cost": 209.08,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 64.1,
+            "memory_utilization_pct": 53.2,
+            "network_in_gb": 636.3,
+            "network_out_gb": 126.2
+        },
+        "tags": {
+            "env": "test",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-77021",
+        "region": "eu-central-1",
+        "instance_class": "db.t3.micro",
+        "engine": "oracle",
+        "monthly_cost_usd": 532.45,
+        "unblended_cost": 793.75,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 44.7,
+            "memory_utilization_pct": 36.4,
+            "connections": 21,
+            "iops": 55
+        },
+        "tags": {
+            "env": "test",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-63121",
+        "region": "eu-west-1",
+        "volume_type": "gp3",
+        "size_gb": 50,
+        "monthly_cost_usd": 3.35,
+        "unblended_cost": 9.84,
+        "usage_amount": 50,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 100,
+            "throughput_mb": 100
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-14530",
+        "region": "us-east-2",
+        "volume_type": "gp2",
+        "size_gb": 1000,
+        "monthly_cost_usd": 79.41,
+        "unblended_cost": 102.03,
+        "usage_amount": 1000,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 50,
+            "throughput_mb": 0
+        },
+        "tags": {
+            "env": "dev",
+            "team": "qa"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-39662",
+        "region": "eu-central-1",
+        "instance_type": "t3.medium",
+        "monthly_cost_usd": 313.25,
+        "unblended_cost": 188.25,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 9.1,
+            "memory_utilization_pct": 58.6,
+            "network_in_gb": 12.2,
+            "network_out_gb": 497.2
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-51583",
+        "region": "us-east-1",
+        "instance_class": "db.t3.micro",
+        "engine": "mysql",
+        "monthly_cost_usd": 786.66,
+        "unblended_cost": 657.97,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 50.2,
+            "memory_utilization_pct": 78.8,
+            "connections": 28,
+            "iops": 26
+        },
+        "tags": {
+            "env": "test",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-35468",
+        "region": "ap-southeast-1",
+        "instance_type": "m5.large",
+        "monthly_cost_usd": 483.51,
+        "unblended_cost": 68.82,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 63.6,
+            "memory_utilization_pct": 83.3,
+            "network_in_gb": 523.2,
+            "network_out_gb": 345.1
+        },
+        "tags": {
+            "env": "test",
+            "team": "ai"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-56517",
+        "region": "eu-central-1",
+        "instance_class": "db.m5.large",
+        "engine": "oracle",
+        "monthly_cost_usd": 506.59,
+        "unblended_cost": 666.42,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 62.6,
+            "memory_utilization_pct": 24.4,
+            "connections": 34,
+            "iops": 199
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-46130",
+        "region": "eu-west-1",
+        "volume_type": "gp3",
+        "size_gb": 500,
+        "monthly_cost_usd": 73.89,
+        "unblended_cost": 31.85,
+        "usage_amount": 500,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 0,
+            "throughput_mb": 50
+        },
+        "tags": {
+            "env": "test",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-30196",
+        "region": "us-west-1",
+        "volume_type": "gp2",
+        "size_gb": 100,
+        "monthly_cost_usd": 7.93,
+        "unblended_cost": 15.8,
+        "usage_amount": 100,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 100,
+            "throughput_mb": 200
+        },
+        "tags": {
+            "env": "prod",
+            "team": "qa"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-84293",
+        "region": "us-west-2",
+        "instance_type": "c5.2xlarge",
+        "monthly_cost_usd": 169.35,
+        "unblended_cost": 424.11,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 13.3,
+            "memory_utilization_pct": 18.9,
+            "network_in_gb": 426.0,
+            "network_out_gb": 101.4
+        },
+        "tags": {
+            "env": "prod",
+            "team": "ai"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-59098",
+        "region": "us-east-1",
+        "instance_type": "t3.large",
+        "monthly_cost_usd": 286.96,
+        "unblended_cost": 376.19,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 5.6,
+            "memory_utilization_pct": 12.5,
+            "network_in_gb": 314.5,
+            "network_out_gb": 714.3
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-24988",
+        "region": "us-east-2",
+        "volume_type": "gp3",
+        "size_gb": 100,
+        "monthly_cost_usd": 15.48,
+        "unblended_cost": 16.36,
+        "usage_amount": 100,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 50,
+            "throughput_mb": 200
+        },
+        "tags": {
+            "env": "dev",
+            "team": "storage"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-19534",
+        "region": "us-west-2",
+        "instance_type": "t3.large",
+        "monthly_cost_usd": 448.7,
+        "unblended_cost": 394.52,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 83.6,
+            "memory_utilization_pct": 2.2,
+            "network_in_gb": 439.4,
+            "network_out_gb": 751.9
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-47146",
+        "region": "us-west-2",
+        "instance_type": "t3.small",
+        "monthly_cost_usd": 158.46,
+        "unblended_cost": 422.06,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 23.3,
+            "memory_utilization_pct": 84.6,
+            "network_in_gb": 740.5,
+            "network_out_gb": 141.1
+        },
+        "tags": {
+            "env": "dev",
+            "team": "api"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-89441",
+        "region": "us-east-2",
+        "volume_type": "gp3",
+        "size_gb": 500,
+        "monthly_cost_usd": 89.49,
+        "unblended_cost": 90.59,
+        "usage_amount": 500,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 1500,
+            "throughput_mb": 0
+        },
+        "tags": {
+            "env": "prod",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-54620",
+        "region": "eu-west-1",
+        "volume_type": "io1",
+        "size_gb": 100,
+        "monthly_cost_usd": 7.8,
+        "unblended_cost": 13.49,
+        "usage_amount": 100,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 100,
+            "throughput_mb": 50
+        },
+        "tags": {
+            "env": "prod",
+            "team": "qa"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-61719",
+        "region": "eu-central-1",
+        "instance_class": "db.t3.micro",
+        "engine": "oracle",
+        "monthly_cost_usd": 507.61,
+        "unblended_cost": 68.74,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 36.6,
+            "memory_utilization_pct": 56.1,
+            "connections": 23,
+            "iops": 12
+        },
+        "tags": {
+            "env": "test",
+            "team": "analytics"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-62735",
+        "region": "us-east-1",
+        "instance_class": "db.r5.2xlarge",
+        "engine": "mysql",
+        "monthly_cost_usd": 705.31,
+        "unblended_cost": 249.73,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 50.1,
+            "memory_utilization_pct": 78.2,
+            "connections": 38,
+            "iops": 112
+        },
+        "tags": {
+            "env": "test",
+            "team": "analytics"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-75610",
+        "region": "ap-south-1",
+        "instance_type": "c5.2xlarge",
+        "monthly_cost_usd": 81.73,
+        "unblended_cost": 416.44,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 8.6,
+            "memory_utilization_pct": 10.2,
+            "network_in_gb": 186.6,
+            "network_out_gb": 261.0
+        },
+        "tags": {
+            "env": "dev",
+            "team": "qa"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-91966",
+        "region": "ap-southeast-1",
+        "instance_class": "db.t3.medium",
+        "engine": "postgres",
+        "monthly_cost_usd": 829.14,
+        "unblended_cost": 339.18,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 53.6,
+            "memory_utilization_pct": 40.9,
+            "connections": 19,
+            "iops": 108
+        },
+        "tags": {
+            "env": "prod",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-64371",
+        "region": "eu-west-1",
+        "volume_type": "gp2",
+        "size_gb": 500,
+        "monthly_cost_usd": 99.38,
+        "unblended_cost": 35.43,
+        "usage_amount": 500,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 1000,
+            "throughput_mb": 100
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-40771",
+        "region": "us-east-1",
+        "instance_class": "db.r5.2xlarge",
+        "engine": "mysql",
+        "monthly_cost_usd": 738.9,
+        "unblended_cost": 786.19,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 77.5,
+            "memory_utilization_pct": 4.9,
+            "connections": 21,
+            "iops": 51
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-12057",
+        "region": "ap-southeast-1",
+        "instance_class": "db.t3.medium",
+        "engine": "oracle",
+        "monthly_cost_usd": 357.96,
+        "unblended_cost": 809.68,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 26.9,
+            "memory_utilization_pct": 34.7,
+            "connections": 27,
+            "iops": 155
+        },
+        "tags": {
+            "env": "dev",
+            "team": "analytics"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-63254",
+        "region": "us-west-1",
+        "volume_type": "io1",
+        "size_gb": 1000,
+        "monthly_cost_usd": 133.91,
+        "unblended_cost": 151.92,
+        "usage_amount": 1000,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 0,
+            "throughput_mb": 200
+        },
+        "tags": {
+            "env": "test",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-81980",
+        "region": "us-east-1",
+        "instance_type": "m5.large",
+        "monthly_cost_usd": 412.89,
+        "unblended_cost": 238.39,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 10.8,
+            "memory_utilization_pct": 85.7,
+            "network_in_gb": 214.8,
+            "network_out_gb": 784.0
+        },
+        "tags": {
+            "env": "test",
+            "team": "ai"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-84466",
+        "region": "ap-south-1",
+        "instance_type": "m5.large",
+        "monthly_cost_usd": 245.9,
+        "unblended_cost": 72.63,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 64.5,
+            "memory_utilization_pct": 40.5,
+            "network_in_gb": 690.9,
+            "network_out_gb": 500.4
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-37882",
+        "region": "eu-central-1",
+        "instance_type": "c5.2xlarge",
+        "monthly_cost_usd": 17.67,
+        "unblended_cost": 235.36,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 14.2,
+            "memory_utilization_pct": 42.0,
+            "network_in_gb": 723.8,
+            "network_out_gb": 60.2
+        },
+        "tags": {
+            "env": "prod",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-40268",
+        "region": "eu-central-1",
+        "instance_class": "db.t3.medium",
+        "engine": "oracle",
+        "monthly_cost_usd": 613.17,
+        "unblended_cost": 142.57,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 70.2,
+            "memory_utilization_pct": 71.1,
+            "connections": 2,
+            "iops": 60
+        },
+        "tags": {
+            "env": "dev",
+            "team": "analytics"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-42546",
+        "region": "eu-central-1",
+        "instance_type": "t2.micro",
+        "monthly_cost_usd": 250.06,
+        "unblended_cost": 431.35,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 44.0,
+            "memory_utilization_pct": 20.5,
+            "network_in_gb": 459.6,
+            "network_out_gb": 241.4
+        },
+        "tags": {
+            "env": "dev",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-99661",
+        "region": "eu-central-1",
+        "instance_type": "t3.medium",
+        "monthly_cost_usd": 352.86,
+        "unblended_cost": 61.68,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 14.1,
+            "memory_utilization_pct": 22.0,
+            "network_in_gb": 791.3,
+            "network_out_gb": 251.0
+        },
+        "tags": {
+            "env": "prod",
+            "team": "api"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-24202",
+        "region": "us-east-1",
+        "instance_type": "c5.2xlarge",
+        "monthly_cost_usd": 360.47,
+        "unblended_cost": 192.21,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 38.5,
+            "memory_utilization_pct": 67.4,
+            "network_in_gb": 125.0,
+            "network_out_gb": 757.9
+        },
+        "tags": {
+            "env": "test",
+            "team": "backend"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-90857",
+        "region": "us-east-1",
+        "instance_type": "c5.2xlarge",
+        "monthly_cost_usd": 451.11,
+        "unblended_cost": 337.43,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 54.6,
+            "memory_utilization_pct": 4.5,
+            "network_in_gb": 198.3,
+            "network_out_gb": 345.7
+        },
+        "tags": {
+            "env": "test",
+            "team": "qa"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-88150",
+        "region": "eu-west-1",
+        "volume_type": "gp3",
+        "size_gb": 1000,
+        "monthly_cost_usd": 137.05,
+        "unblended_cost": 94.24,
+        "usage_amount": 1000,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 100,
+            "throughput_mb": 50
+        },
+        "tags": {
+            "env": "prod",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-53874",
+        "region": "ap-south-1",
+        "instance_type": "t3.small",
+        "monthly_cost_usd": 26.42,
+        "unblended_cost": 317.24,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 47.2,
+            "memory_utilization_pct": 85.0,
+            "network_in_gb": 755.1,
+            "network_out_gb": 62.3
+        },
+        "tags": {
+            "env": "test",
+            "team": "ai"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-80920",
+        "region": "us-east-1",
+        "instance_class": "db.r5.2xlarge",
+        "engine": "oracle",
+        "monthly_cost_usd": 538.74,
+        "unblended_cost": 996.24,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 75.0,
+            "memory_utilization_pct": 61.7,
+            "connections": 15,
+            "iops": 11
+        },
+        "tags": {
+            "env": "test",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-20435",
+        "region": "us-east-1",
+        "instance_type": "m5.xlarge",
+        "monthly_cost_usd": 195.52,
+        "unblended_cost": 163.94,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 4.1,
+            "memory_utilization_pct": 12.3,
+            "network_in_gb": 411.7,
+            "network_out_gb": 367.1
+        },
+        "tags": {
+            "env": "prod",
+            "team": "api"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "RDS",
+        "resource_id": "db-80950",
+        "region": "us-east-1",
+        "instance_class": "db.t3.micro",
+        "engine": "mysql",
+        "monthly_cost_usd": 853.77,
+        "unblended_cost": 482.94,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 63.1,
+            "memory_utilization_pct": 2.9,
+            "connections": 4,
+            "iops": 12
+        },
+        "tags": {
+            "env": "dev",
+            "team": "customer-service"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EC2",
+        "resource_id": "i-34727",
+        "region": "us-west-2",
+        "instance_type": "t2.micro",
+        "monthly_cost_usd": 357.91,
+        "unblended_cost": 452.74,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 4.6,
+            "memory_utilization_pct": 1.8,
+            "network_in_gb": 12.5,
+            "network_out_gb": 301.9
+        },
+        "tags": {
+            "env": "test",
+            "team": "ai"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "service": "EBS",
+        "resource_id": "vol-94600",
+        "region": "eu-west-1",
+        "volume_type": "gp3",
+        "size_gb": 100,
+        "monthly_cost_usd": 5.14,
+        "unblended_cost": 18.23,
+        "usage_amount": 100,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 1500,
+            "throughput_mb": 0
+        },
+        "tags": {
+            "env": "prod",
+            "team": "qa"
+        },
+        "line_item_type": "Usage"
+    }
+]

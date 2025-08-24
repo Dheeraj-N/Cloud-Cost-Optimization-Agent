@@ -1,0 +1,9 @@
+name: load_billing_file
+description: Load AWS billing data JSON into memory for analysis.
+inputs:
+  file_path: string  # path to billing file, e.g., data/mock-data.json
+outputs:
+  resources: list[object]  # list of resource dicts with cost + metrics
+  metadata:
+    source: string  # e.g., "mock-data.json"
+    record_count: int

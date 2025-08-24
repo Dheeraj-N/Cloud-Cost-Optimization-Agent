@@ -1,0 +1,15 @@
+name: detect_waste
+description: Analyze resources to detect underutilized or unnecessary services.
+inputs:
+  resources: list[object]  # from load_billing_file
+outputs:
+  findings: list[object]
+    - resource_id: string
+      service: string
+      action: string  # terminate, downsize, delete, etc.
+      reason: string
+      current_cost: float
+      potential_savings: float
+  stats:
+    count_analyzed: int
+    count_flagged: int

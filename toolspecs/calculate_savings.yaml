@@ -1,0 +1,12 @@
+name: calculate_savings
+description: Summarize total potential savings from findings, grouped by service.
+inputs:
+  findings: list[object]  # from detect_waste
+outputs:
+  summary:
+    total_current_cost: float
+    total_potential_savings: float
+    by_service: dict
+      EC2: float
+      RDS: float
+      EBS: float

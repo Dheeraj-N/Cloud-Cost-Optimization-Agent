@@ -1,0 +1,221 @@
+[
+    {
+        "resource_id": "i-0a1b2c3d4e",
+        "service": "EC2",
+        "region": "us-east-1",
+        "instance_type": "t3.large",
+        "monthly_cost_usd": 185.00,
+        "unblended_cost": 185.00,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 3.5,
+            "memory_utilization_pct": 18.0,
+            "network_in_gb": 12,
+            "network_out_gb": 9
+        },
+        "tags": {
+            "env": "dev",
+            "team": "backend"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "i-0f1e2d3c4b",
+        "service": "EC2",
+        "region": "us-west-2",
+        "instance_type": "m5.xlarge",
+        "monthly_cost_usd": 340.00,
+        "unblended_cost": 340.00,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 65.0,
+            "memory_utilization_pct": 72.0,
+            "network_in_gb": 230,
+            "network_out_gb": 180
+        },
+        "tags": {
+            "env": "prod",
+            "team": "api"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "i-0987zyx321",
+        "service": "EC2",
+        "region": "ap-south-1",
+        "instance_type": "t2.micro",
+        "monthly_cost_usd": 12.50,
+        "unblended_cost": 12.50,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 1.2,
+            "memory_utilization_pct": 9.5,
+            "network_in_gb": 0.5,
+            "network_out_gb": 0.2
+        },
+        "tags": {
+            "env": "test",
+            "team": "qa"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "vol-0abc1234",
+        "service": "EBS",
+        "region": "us-east-2",
+        "volume_type": "gp3",
+        "size_gb": 100,
+        "monthly_cost_usd": 10.00,
+        "unblended_cost": 10.00,
+        "usage_amount": 100,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 0,
+            "throughput_mb": 0
+        },
+        "tags": {
+            "env": "test",
+            "owner": "qa-team"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "vol-0def5678",
+        "service": "EBS",
+        "region": "us-west-1",
+        "volume_type": "io1",
+        "size_gb": 500,
+        "monthly_cost_usd": 75.00,
+        "unblended_cost": 75.00,
+        "usage_amount": 500,
+        "usage_unit": "GB-month",
+        "attached": true,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 1500,
+            "throughput_mb": 400
+        },
+        "tags": {
+            "env": "prod",
+            "team": "data"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "db-0123abc",
+        "service": "RDS",
+        "region": "us-west-2",
+        "instance_class": "db.m5.large",
+        "engine": "postgres",
+        "monthly_cost_usd": 360.00,
+        "unblended_cost": 360.00,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 12.0,
+            "memory_utilization_pct": 28.0,
+            "connections": 15,
+            "iops": 60
+        },
+        "tags": {
+            "env": "prod",
+            "team": "customer-service"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "db-0456def",
+        "service": "RDS",
+        "region": "ap-southeast-1",
+        "instance_class": "db.t3.medium",
+        "engine": "mysql",
+        "monthly_cost_usd": 95.00,
+        "unblended_cost": 95.00,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 3.0,
+            "memory_utilization_pct": 12.0,
+            "connections": 3,
+            "iops": 20
+        },
+        "tags": {
+            "env": "dev",
+            "team": "analytics"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "i-0555alpha",
+        "service": "EC2",
+        "region": "eu-central-1",
+        "instance_type": "c5.2xlarge",
+        "monthly_cost_usd": 450.00,
+        "unblended_cost": 450.00,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 85.0,
+            "memory_utilization_pct": 63.0,
+            "network_in_gb": 700,
+            "network_out_gb": 650
+        },
+        "tags": {
+            "env": "prod",
+            "team": "ai"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "vol-0789ghi",
+        "service": "EBS",
+        "region": "eu-west-1",
+        "volume_type": "gp2",
+        "size_gb": 200,
+        "monthly_cost_usd": 20.00,
+        "unblended_cost": 20.00,
+        "usage_amount": 200,
+        "usage_unit": "GB-month",
+        "attached": false,
+        "metrics": {
+            "cpu_utilization_pct": 0.0,
+            "memory_utilization_pct": 0.0,
+            "iops": 0,
+            "throughput_mb": 0
+        },
+        "tags": {
+            "env": "dev",
+            "owner": "temp-user"
+        },
+        "line_item_type": "Usage"
+    },
+    {
+        "resource_id": "db-0789ghi",
+        "service": "RDS",
+        "region": "us-east-1",
+        "instance_class": "db.r5.2xlarge",
+        "engine": "oracle",
+        "monthly_cost_usd": 920.00,
+        "unblended_cost": 920.00,
+        "usage_amount": 720,
+        "usage_unit": "Hours",
+        "metrics": {
+            "cpu_utilization_pct": 5.0,
+            "memory_utilization_pct": 9.0,
+            "connections": 6,
+            "iops": 25
+        },
+        "tags": {
+            "env": "prod",
+            "team": "finance"
+        },
+        "line_item_type": "Usage"
+    }
+]

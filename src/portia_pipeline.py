@@ -1,0 +1,153 @@
+import json
+import logging
+import os
+from dotenv import load_dotenv
+from portia import Portia, Config
+
+# Load environment variables
+load_dotenv()
+
+# Import tools
+from src.tools.load_billing_file import load_billing_file
+from src.tools.detect_waste import detect_waste
+from src.tools.calculate_savings import calculate_savings
+from src.tools.build_report import build_report
+from src.tools.generate_reason import generate_reason  # AI reasoning tool
+
+# === Logger Setup ===
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s [%(levelname)s] %(message)s"
+)
+
+# ---------------------------
+# 1️⃣ Configure Portia
+# ---------------------------
+config = Config(
+    llm_provider="openai",                     # specify OpenAI provider
+    default_model="gpt-4.1-mini",             # default model
+    openai_api_key=os.getenv("OPENAI_API_KEY"),# fetch API key from .env
+    log_steps=True                             # enable step logging
+)
+
+# ---------------------------
+# 2️⃣ Create Portia Agent
+# ---------------------------
+agent = Portia(config=config)
+
+# ---------------------------
+# 3️⃣ Register Tools
+# ---------------------------
+tools = [
+    {
+        "name": "load_billing_file",
+        "func": load_billing_file,
+        "description": "Load AWS billing JSON into memory",
+        "inputs": {"file_path": str},
+        "outputs": {"resources": list, "metadata": dict}
+    },
+    {
+        "name": "detect_waste",
+        "func": detect_waste,
+        "description": "Detect underutilized AWS resources",
+        "inputs": {"resources": list},
+        "outputs": {"findings": list, "stats": dict}
+    },
+    {
+        "name": "calculate_savings",
+        "func": calculate_savings,
+        "description": "Summarize total potential savings by service",
+        "inputs": {"findings": list},
+        "outputs": {"summary": dict}
+    },
+    {
+        "name": "generate_reason",
+        "func": generate_reason,
+        "description": "Generate AI reasoning for each resource action (terminate, resize, run)",
+        "inputs": {"resource": dict},
+        "outputs": {"reason": str}
+    },
+    {
+        "name": "build_report",
+        "func": build_report,
+        "description": "Generate Markdown/JSON report from findings and summary",
+        "inputs": {
+            "findings": list,
+            "summary": dict,
+            "format": str,
+            "approvals_required": bool
+        },
+        "outputs": {"report_md": str, "report_json": dict, "approvals": dict}
+    }
+]
+
+for t in tools:
+    try:
+        agent.register_tool(**t)
+        logging.info(f"Registered tool: {t['name']}")
+    except Exception as e:
+        logging.error(f"Failed to register tool {t['name']}: {e}", exc_info=True)
+
+# ---------------------------
+# 4️⃣ Planner Prompt
+# ---------------------------
+planner_prompt = """
+Load billing file → detect waste → compute savings → generate AI reasoning for each flagged resource → render report;
+No destructive actions;
+Ask for approval if action=terminate/resize.
+"""
+
+# ---------------------------
+# 5️⃣ Execute Plan + Hooks
+# ---------------------------
+try:
+    result = agent.plan_and_execute(
+        prompt=planner_prompt,
+        input_data={
+            "load_billing_file": {"file_path": "data/mock-data-10.json"},
+            "build_report": {"format": "markdown", "approvals_required": True}
+        },
+        execution_hooks={
+            "on_step_start": lambda step_name: logging.info(f"[STEP] Starting {step_name}"),
+            "on_step_end": lambda step_name: logging.info(f"[DONE] Finished {step_name}")
+        }
+    )
+except FileNotFoundError as fe:
+    logging.critical(f"Billing file not found: {fe}")
+    result = {}
+except json.JSONDecodeError as je:
+    logging.critical(f"Invalid JSON format: {je}")
+    result = {}
+except Exception as e:
+    logging.critical(f"Portia plan execution failed: {e}", exc_info=True)
+    result = {}
+
+# ---------------------------
+# 6️⃣ Display Reports
+# ---------------------------
+try:
+    if "build_report" in result:
+        report_data = result["build_report"]
+
+        md_report = report_data.get("report_md")
+        if md_report:
+            print("\n==== Markdown Report ====\n")
+            print(md_report)
+        else:
+            logging.warning("Markdown report is empty.")
+
+        json_report = report_data.get("report_json")
+        if json_report:
+            report_file = "data/portia_report.json"
+            try:
+                with open(report_file, "w") as f:
+                    json.dump(json_report, f, indent=2)
+                logging.info(f"JSON report saved to {report_file}")
+            except Exception as e:
+                logging.error(f"Failed to save JSON report: {e}", exc_info=True)
+        else:
+            logging.warning("JSON report is empty.")
+    else:
+        logging.warning("No report generated by Portia agent.")
+except Exception as e:
+    logging.error(f"Error displaying reports: {e}", exc_info=True)
